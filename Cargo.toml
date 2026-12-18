@@ -1,0 +1,18 @@
+[package]
+name = "omezhka"
+version = "0.2.0"
+edition = "2021"
+description = "VISE plugin that strips and restores the current GTA VI protagonist's outfit"
+license = "MIT"
+authors = ["omezhka contributors"]
+
+[lib]
+name = "omezhka"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "unwind"
+strip = "symbols"
